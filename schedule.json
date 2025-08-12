@@ -1,0 +1,338 @@
+[
+  {
+    "schedule_id": "S001",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00001",
+    "start_time": "12:40",
+    "stop_time": "12:42"
+  },
+  {
+    "schedule_id": "S002",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00002",
+    "start_time": "12:44",
+    "stop_time": "12:46"
+  },
+  {
+    "schedule_id": "S003",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00003",
+    "start_time": "12:48",
+    "stop_time": "12:50"
+  },
+  {
+    "schedule_id": "S004",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00004",
+    "start_time": "12:52",
+    "stop_time": "12:54"
+  },
+  {
+    "schedule_id": "S005",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00005",
+    "start_time": "12:56",
+    "stop_time": "12:58"
+  },
+  {
+    "schedule_id": "S006",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00006",
+    "start_time": "13:00",
+    "stop_time": "13:02"
+  },
+  {
+    "schedule_id": "S007",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00004",
+    "start_time": "13:04",
+    "stop_time": "13:06"
+  },
+  {
+    "schedule_id": "S008",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00005",
+    "start_time": "13:08",
+    "stop_time": "13:10"
+  },
+  {
+    "schedule_id": "S009",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00006",
+    "start_time": "13:12",
+    "stop_time": "13:14"
+  },
+  {
+    "schedule_id": "S010",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00004",
+    "start_time": "13:16",
+    "stop_time": "13:18"
+  },
+  {
+    "schedule_id": "S011",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00005",
+    "start_time": "13:20",
+    "stop_time": "13:22"
+  },
+  {
+    "schedule_id": "S012",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00006",
+    "start_time": "13:24",
+    "stop_time": "13:26"
+  },
+  {
+    "schedule_id": "S013",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00004",
+    "start_time": "13:28",
+    "stop_time": "13:30"
+  },
+  {
+    "schedule_id": "S014",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00005",
+    "start_time": "13:32",
+    "stop_time": "13:34"
+  },
+  {
+    "schedule_id": "S015",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00006",
+    "start_time": "13:36",
+    "stop_time": "13:38"
+  },
+  {
+    "schedule_id": "S016",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00004",
+    "start_time": "13:40",
+    "stop_time": "13:42"
+  },
+  {
+    "schedule_id": "S017",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00005",
+    "start_time": "13:44",
+    "stop_time": "13:46"
+  },
+  {
+    "schedule_id": "S018",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00006",
+    "start_time": "13:48",
+    "stop_time": "13:50"
+  },
+  {
+    "schedule_id": "S019",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00004",
+    "start_time": "13:52",
+    "stop_time": "13:54"
+  },
+  {
+    "schedule_id": "S020",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00005",
+    "start_time": "13:56",
+    "stop_time": "13:58"
+  },
+  {
+    "schedule_id": "S021",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00006",
+    "start_time": "14:00",
+    "stop_time": "14:02"
+  },
+  {
+    "schedule_id": "S022",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00004",
+    "start_time": "14:04",
+    "stop_time": "14:06"
+  },
+  {
+    "schedule_id": "S023",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00005",
+    "start_time": "14:08",
+    "stop_time": "14:10"
+  },
+  {
+    "schedule_id": "S024",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00006",
+    "start_time": "14:12",
+    "stop_time": "14:14"
+  },
+  {
+    "schedule_id": "S025",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00004",
+    "start_time": "14:16",
+    "stop_time": "14:18"
+  },
+  {
+    "schedule_id": "S026",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00005",
+    "start_time": "14:20",
+    "stop_time": "14:22"
+  },
+  {
+    "schedule_id": "S027",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00006",
+    "start_time": "14:24",
+    "stop_time": "14:26"
+  },
+  {
+    "schedule_id": "S028",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00004",
+    "start_time": "14:28",
+    "stop_time": "14:30"
+  },
+  {
+    "schedule_id": "S029",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00005",
+    "start_time": "14:32",
+    "stop_time": "14:34"
+  },
+  {
+    "schedule_id": "S030",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00006",
+    "start_time": "14:36",
+    "stop_time": "14:38"
+  },
+  {
+    "schedule_id": "S031",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00004",
+    "start_time": "14:40",
+    "stop_time": "14:42"
+  },
+  {
+    "schedule_id": "S032",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00005",
+    "start_time": "14:44",
+    "stop_time": "14:46"
+  },
+  {
+    "schedule_id": "S033",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00006",
+    "start_time": "14:48",
+    "stop_time": "14:50"
+  },
+  {
+    "schedule_id": "S034",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00004",
+    "start_time": "14:52",
+    "stop_time": "14:54"
+  },
+  {
+    "schedule_id": "S035",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00005",
+    "start_time": "14:56",
+    "stop_time": "14:58"
+  },
+  {
+    "schedule_id": "S036",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00006",
+    "start_time": "15:00",
+    "stop_time": "15:02"
+  },
+  {
+    "schedule_id": "S037",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00004",
+    "start_time": "15:04",
+    "stop_time": "15:06"
+  },
+  {
+    "schedule_id": "S038",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00005",
+    "start_time": "15:08",
+    "stop_time": "15:10"
+  },
+  {
+    "schedule_id": "S039",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00006",
+    "start_time": "15:12",
+    "stop_time": "15:14"
+  },
+  {
+    "schedule_id": "S040",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00004",
+    "start_time": "15:16",
+    "stop_time": "15:18"
+  },
+  {
+    "schedule_id": "S041",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00005",
+    "start_time": "15:20",
+    "stop_time": "15:22"
+  },
+  {
+    "schedule_id": "S042",
+    "charge_box_id": "24P000133",
+    "connector_id": "1",
+    "id_tag": "APP-00006",
+    "start_time": "15:24",
+    "stop_time": "15:26"
+  }
+]
